@@ -1,7 +1,7 @@
 /* TEAM */
 Developer: Matthew Crook
 Site: https://mattcrook.nz
-Mastodon: @matt@mastodon.nz
+Mastodon: @matt@crook.lol
 Location: Auckland, New Zealand
 
 /* SITE */
